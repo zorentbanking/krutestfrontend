@@ -15,8 +15,8 @@
    NAVBAR
 ========================= */
 
-header-border {
-  border-bottom: 1px solid #e1e4e7;}
+.header-border {
+  border-bottom: 1px solid #e9ecef;}
 
 /* --- Glowing ZORENT Logo --- */
 .logo-glow {
@@ -567,3 +567,16 @@ header-border {
     background: #dc2626;
     transform: scale(1.08);
   }
+
+  .zorent-auth-wrapper {
+  min-height: 100vh;
+  background-color: #f1f5f9;
+  font-family: 'Inter', sans-serif;
+  background-image: url('/assets/login-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  background-attachment: fixed;
+}
